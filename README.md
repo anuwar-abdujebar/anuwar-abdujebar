@@ -37,7 +37,7 @@ A student-focused learning platform built with an emphasis on practical learning
 
 **Technologies:** TypeScript · React · Supabase
 
-[Explore the repository](https://github.com/Waaree-An/taffi-taf)
+[Explore the repository](https://github.com/anuwar-abdujebar/facheebook)
 
 ### Personal Portfolio
 
